@@ -1,1 +1,2 @@
-# vi-tma-front
+# VI-TMA-Front
+telegram mini application
